@@ -3,6 +3,8 @@
 Main entry point for the AI Document Automation Engine
 """
 
+import utils.transport
+import utils.session
 import asyncio
 import sys
 from pathlib import Path

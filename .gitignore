@@ -27,7 +27,6 @@ wheels/
 *.egg
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -35,8 +34,6 @@ wheels/
 .DS_Store
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # Logs and data
@@ -57,3 +54,5 @@ htmlcov/
 
 # Notebooks
 .ipynb_checkpoints/
+config.bat
+node_modules
